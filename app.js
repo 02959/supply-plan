@@ -291,27 +291,23 @@
     tb.innerHTML = items.map(function (i, k) {
       var pct = Math.min(100, Math.max(0, 100 - i.dLeft / 90 * 100));
       return '<tr data-k="' + k + '">' +
-        "<td><b>" + esc(i.cat) + '</b><div class="sub" style="font-size:12px">' +
-        esc(i.name) + "</div></td>" +
+        '<td class="cat"><b>' + esc(i.cat) + "</b>" +
+          (i.name && i.name !== i.cat
+            ? '<div class="sub" style="font-size:10.5px">' + esc(i.name) + "</div>" : "") +
+        "</td>" +
         '<td class="num"><input type="number" step="1" min="0" value="' + Math.floor(i.stockNow) +
-        '" data-f="stock"><div class="sub" style="font-size:11px">' + esc(i.unit) + "</div></td>" +
+          '" data-f="stock"><div class="sub" style="font-size:10.5px">' + esc(i.unit) + "</div></td>" +
         '<td class="num"><input type="number" step="1" min="0" value="' + Math.round(i.rate) +
-        '" data-f="rate"></td>' +
+          '" data-f="rate"></td>' +
         '<td class="num">' + iso(i.runout) +
-        '<div class="sub" style="font-size:11px">' + Math.max(0, Math.round(i.dLeft)) +
-        " 天后</div></td>" +
-        '<td class="sub" style="white-space:nowrap">' + md(iso(i.early)) + " ~ " +
-        md(iso(i.late)) + "</td>" +
-        '<td class="num">' + (i.per100 != null ? i.per100.toFixed(3) : "—") +
-        '<div class="sub" style="font-size:11px">元/100' + esc(i.unit) + "</div></td>" +
+          '<div class="sub" style="font-size:10.5px">' + Math.max(0, Math.round(i.dLeft)) + " 天后" +
+          "</div></td>" +
         '<td class="num ' + ageCls(i) + '">' + (i.stockAt ? md(i.stockAt) : "—") +
-        '<div style="font-size:11px;opacity:.85">' + ageText(i) + "</div></td>" +
-        '<td class="num">' + (i.cover < 9999 ? Math.round(i.cover) + " 天" : "—") +
-        '<div class="hbar" style="margin-top:4px"><i style="width:' + pct + '%"></i></div></td>' +
-        '<td style="white-space:nowrap">' +
-        '<button class="ghost" data-checkin="' + esc(i.cat) + '" title="买了就点">🧾</button>' +
-        '<button class="ghost" data-add="' + esc(i.cat) + '" title="只记价格">＋</button>' +
-        "</td></tr>";
+          '<div style="font-size:10.5px;opacity:.85">' + ageText(i) + "</div></td>" +
+        '<td class="act"><button class="ghost" data-checkin="' + esc(i.cat) +
+          '" title="买了就点">🧾</button><button class="ghost" data-add="' + esc(i.cat) +
+          '" title="只记价格">＋</button></td>' +
+        "</tr>";
     }).join("");
   }
 

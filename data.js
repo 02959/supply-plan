@@ -1,6 +1,6 @@
 /* 唯一数据源：改这里的 JSON 即可，不用碰程序 */
 window.SUPPLY_DATA = {
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "settings": {
     "safetyDays": 7,
     "freeShip": 59,
@@ -34,8 +34,8 @@ window.SUPPLY_DATA = {
       "cat": "抽纸",
       "name": "抽纸",
       "unit": "抽",
-      "stock": 600.0,
-      "stockAt": "2026-11-20",
+      "stock": 487.0,
+      "stockAt": "2026-12-02",
       "rate": 282.0,
       "rateFast": 343.0,
       "rateSlow": 240.0,
@@ -177,8 +177,8 @@ window.SUPPLY_DATA = {
       "cat": "手帕纸",
       "name": "手帕纸",
       "unit": "张",
-      "stock": 105.0,
-      "stockAt": "2026-11-20",
+      "stock": 75.0,
+      "stockAt": "2026-12-02",
       "rate": 75.0,
       "rateFast": 90.0,
       "rateSlow": 60.0,
@@ -208,8 +208,8 @@ window.SUPPLY_DATA = {
       "cat": "洗脸巾",
       "name": "洗脸巾",
       "unit": "抽",
-      "stock": 180.0,
-      "stockAt": "2026-11-20",
+      "stock": 138.0,
+      "stockAt": "2026-12-02",
       "rate": 105.0,
       "rateFast": 120.0,
       "rateSlow": 90.0,
@@ -287,8 +287,8 @@ window.SUPPLY_DATA = {
       "cat": "湿巾",
       "name": "湿巾",
       "unit": "抽",
-      "stock": 40.0,
-      "stockAt": "2026-11-20",
+      "stock": 27.0,
+      "stockAt": "2026-12-02",
       "rate": 32.0,
       "rateFast": 43.0,
       "rateSlow": 21.0,
@@ -334,8 +334,8 @@ window.SUPPLY_DATA = {
       "cat": "洗手液",
       "name": "洗手液",
       "unit": "ml",
-      "stock": 450.0,
-      "stockAt": "2026-11-20",
+      "stock": 396.0,
+      "stockAt": "2026-12-02",
       "rate": 135.0,
       "rateFast": 150.0,
       "rateSlow": 123.0,
@@ -413,8 +413,8 @@ window.SUPPLY_DATA = {
       "cat": "牙膏",
       "name": "牙膏",
       "unit": "g",
-      "stock": 120.0,
-      "stockAt": "2026-11-20",
+      "stock": 84.0,
+      "stockAt": "2026-12-02",
       "rate": 90.0,
       "rateFast": 98.0,
       "rateSlow": 83.0,
@@ -458,29 +458,20 @@ window.SUPPLY_DATA = {
     },
     {
       "cat": "洗衣液",
-      "name": "洗衣液",
+      "name": "威露士 la 有氧洗衣液 松木香",
       "unit": "ml",
-      "stock": 400.0,
-      "stockAt": "2026-11-20",
-      "rate": 750.0,
-      "rateFast": 857.0,
-      "rateSlow": 667.0,
+      "stock": 2100.0,
+      "stockAt": "2026-12-02",
+      "rate": 500.0,
+      "rateFast": 625.0,
+      "rateSlow": 375.0,
       "offers": [
         {
-          "name": "洗衣液",
+          "name": "威露士 la 有氧洗衣液 松木香",
           "spec": "2L",
           "total": 2000.0,
           "unit": "ml",
-          "price": 33.9,
-          "ply": 0,
-          "cls": ""
-        },
-        {
-          "name": "洗衣液",
-          "spec": "1L",
-          "total": 1000.0,
-          "unit": "ml",
-          "price": 18.9,
+          "price": 18.77,
           "ply": 0,
           "cls": ""
         }
@@ -489,9 +480,9 @@ window.SUPPLY_DATA = {
         {
           "d": "2026-11-23",
           "raw": 18.9,
-          "per100": 1.89,
-          "total": 1000.0,
-          "spec": "1L"
+          "per100": 0.945,
+          "total": 2000.0,
+          "spec": "2L"
         },
         {
           "d": "2026-11-23",
@@ -499,63 +490,54 @@ window.SUPPLY_DATA = {
           "per100": 1.695,
           "total": 2000.0,
           "spec": "2L"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 18.77,
+          "per100": 0.9385,
+          "total": 2000.0,
+          "spec": "2L"
         }
       ],
-      "lastLow": 1.695
+      "lastLow": 0.9385
     },
     {
       "cat": "衣物消毒液",
-      "name": "衣物消毒液",
+      "name": "威露士 衣物消毒液 清新",
       "unit": "ml",
-      "stock": 300.0,
-      "stockAt": "2026-11-20",
-      "rate": 600.0,
-      "rateFast": 667.0,
-      "rateSlow": 545.0,
+      "stock": 1600.0,
+      "stockAt": "2026-12-02",
+      "rate": 400.0,
+      "rateFast": 500.0,
+      "rateSlow": 300.0,
       "offers": [
         {
-          "name": "衣物消毒液",
-          "spec": "1.5L",
-          "total": 1500.0,
+          "name": "威露士 衣物消毒液 清新",
+          "spec": "1.6L",
+          "total": 1600.0,
           "unit": "ml",
-          "price": 49.9,
-          "ply": 0,
-          "cls": ""
-        },
-        {
-          "name": "衣物消毒液",
-          "spec": "750ml",
-          "total": 750.0,
-          "unit": "ml",
-          "price": 29.9,
+          "price": 31.68,
           "ply": 0,
           "cls": ""
         }
       ],
       "hist": [
         {
-          "d": "2026-11-23",
-          "raw": 29.9,
-          "per100": 3.9867,
-          "total": 750.0,
-          "spec": "750ml"
-        },
-        {
-          "d": "2026-11-23",
-          "raw": 49.9,
-          "per100": 3.3267,
-          "total": 1500.0,
-          "spec": "1.5L"
+          "d": "2026-12-02",
+          "raw": 31.68,
+          "per100": 1.98,
+          "total": 1600.0,
+          "spec": "1.6L"
         }
       ],
-      "lastLow": 3.3267
+      "lastLow": 1.98
     },
     {
       "cat": "沐浴露",
       "name": "沐浴露",
       "unit": "ml",
-      "stock": 150.0,
-      "stockAt": "2026-11-20",
+      "stock": 30.0,
+      "stockAt": "2026-12-02",
       "rate": 300.0,
       "rateFast": 321.0,
       "rateSlow": 281.0,
@@ -585,8 +567,8 @@ window.SUPPLY_DATA = {
       "cat": "洗发水",
       "name": "洗发水",
       "unit": "ml",
-      "stock": 150.0,
-      "stockAt": "2026-11-20",
+      "stock": 322.0,
+      "stockAt": "2026-12-02",
       "rate": 288.0,
       "rateFast": 309.0,
       "rateSlow": 270.0,
@@ -608,26 +590,33 @@ window.SUPPLY_DATA = {
           "per100": 6.875,
           "total": 288.0,
           "spec": "288ml"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 19.8,
+          "per100": 6.875,
+          "total": 288.0,
+          "spec": "288ml"
         }
       ],
       "lastLow": 6.875
     },
     {
       "cat": "薄荷糖",
-      "name": "薄荷糖",
+      "name": "都市牧场 无糖薄荷糖 柠檬味",
       "unit": "g",
-      "stock": 68.0,
-      "stockAt": "2026-11-20",
+      "stock": 91.0,
+      "stockAt": "2026-12-02",
       "rate": 54.0,
       "rateFast": 68.0,
       "rateSlow": 45.0,
       "offers": [
         {
-          "name": "薄荷糖",
+          "name": "都市牧场 无糖薄荷糖 柠檬味",
           "spec": "45g",
           "total": 45.0,
           "unit": "g",
-          "price": 6.9,
+          "price": 6.21,
           "ply": 0,
           "cls": ""
         }
@@ -639,9 +628,16 @@ window.SUPPLY_DATA = {
           "per100": 15.3333,
           "total": 45.0,
           "spec": "45g"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 6.21,
+          "per100": 13.8,
+          "total": 45.0,
+          "spec": "45g"
         }
       ],
-      "lastLow": 15.3333
+      "lastLow": 13.8
     }
   ]
 };

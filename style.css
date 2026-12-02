@@ -128,3 +128,16 @@ td.age5{background:rgba(239,68,68,.18);color:#991b1b;font-weight:700}
   td.age4{color:#fdba74}
   td.age5{color:#fca5a5}
 }
+
+/* 物品清单：手机窄屏下收紧 */
+#tbl{font-size:13px}
+#tbl th,#tbl td{padding:7px 5px}
+#tbl td.cat{white-space:nowrap;min-width:56px}
+#tbl td.act{white-space:nowrap;padding-left:0}
+#tbl td.act button{padding:4px 6px;margin-left:2px}
+#tbl input[type=number]{width:58px;padding:4px 5px;font-size:13px}
+@media(max-width:420px){
+  #tbl th,#tbl td{padding:6px 4px}
+  #tbl{font-size:12.5px}
+  #tbl input[type=number]{width:52px}
+}
