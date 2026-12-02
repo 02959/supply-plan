@@ -32,7 +32,7 @@ window.SUPPLY_DATA = {
   "items": [
     {
       "cat": "抽纸",
-      "name": "抽纸",
+      "name": "维达 棉韧",
       "unit": "抽",
       "stock": 487.0,
       "stockAt": "2026-12-02",
@@ -41,7 +41,16 @@ window.SUPPLY_DATA = {
       "rateSlow": 240.0,
       "offers": [
         {
-          "name": "抽纸",
+          "name": "维达 棉韧",
+          "spec": "100抽×20包",
+          "total": 2000.0,
+          "unit": "抽",
+          "price": 42.9,
+          "ply": 3,
+          "cls": "3层"
+        },
+        {
+          "name": "维达 棉韧",
           "spec": "100抽×4包",
           "total": 400.0,
           "unit": "抽",
@@ -50,7 +59,7 @@ window.SUPPLY_DATA = {
           "cls": "3层"
         },
         {
-          "name": "抽纸",
+          "name": "维达 棉韧",
           "spec": "100抽×24包",
           "total": 2400.0,
           "unit": "抽",
@@ -59,16 +68,7 @@ window.SUPPLY_DATA = {
           "cls": "3层"
         },
         {
-          "name": "抽纸",
-          "spec": "100抽×20包",
-          "total": 2000.0,
-          "unit": "抽",
-          "price": 46.9,
-          "ply": 3,
-          "cls": "3层"
-        },
-        {
-          "name": "抽纸",
+          "name": "维达 棉韧",
           "spec": "90抽×18包",
           "total": 1620.0,
           "unit": "抽",
@@ -77,7 +77,7 @@ window.SUPPLY_DATA = {
           "cls": "3层"
         },
         {
-          "name": "抽纸",
+          "name": "得宝 小雏菊",
           "spec": "80抽×4包",
           "total": 320.0,
           "unit": "抽",
@@ -86,7 +86,7 @@ window.SUPPLY_DATA = {
           "cls": "4层"
         },
         {
-          "name": "抽纸",
+          "name": "得宝 小雏菊",
           "spec": "80抽×8包",
           "total": 640.0,
           "unit": "抽",
@@ -95,8 +95,8 @@ window.SUPPLY_DATA = {
           "cls": "4层"
         },
         {
-          "name": "抽纸",
-          "spec": "4层 90抽×3包",
+          "name": "得宝 试用装",
+          "spec": "90抽×3包",
           "total": 270.0,
           "unit": "抽",
           "price": 10.9,
@@ -104,8 +104,8 @@ window.SUPPLY_DATA = {
           "cls": "4层"
         },
         {
-          "name": "抽纸",
-          "spec": "4层 90抽×18包",
+          "name": "得宝",
+          "spec": "90抽×18包",
           "total": 1620.0,
           "unit": "抽",
           "price": 65.9,
@@ -169,13 +169,69 @@ window.SUPPLY_DATA = {
           "per100": 3.5781,
           "total": 640.0,
           "spec": "80抽×8包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 10.9,
+          "per100": 3.4063,
+          "total": 320.0,
+          "spec": "80抽×4包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 22.9,
+          "per100": 3.5781,
+          "total": 640.0,
+          "spec": "80抽×8包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 10.9,
+          "per100": 4.037,
+          "total": 270.0,
+          "spec": "90抽×3包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 65.9,
+          "per100": 4.0679,
+          "total": 1620.0,
+          "spec": "90抽×18包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 8.9,
+          "per100": 2.225,
+          "total": 400.0,
+          "spec": "100抽×4包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 42.9,
+          "per100": 2.145,
+          "total": 2000.0,
+          "spec": "100抽×20包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 53.9,
+          "per100": 2.2458,
+          "total": 2400.0,
+          "spec": "100抽×24包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 38.9,
+          "per100": 2.4012,
+          "total": 1620.0,
+          "spec": "90抽×18包"
         }
       ],
-      "lastLow": 2.225
+      "lastLow": 2.145
     },
     {
       "cat": "手帕纸",
-      "name": "手帕纸",
+      "name": "得宝 雪松木质香",
       "unit": "张",
       "stock": 75.0,
       "stockAt": "2026-12-02",
@@ -184,13 +240,13 @@ window.SUPPLY_DATA = {
       "rateSlow": 60.0,
       "offers": [
         {
-          "name": "手帕纸",
+          "name": "得宝 雪松木质香",
           "spec": "7张×12包",
           "total": 84.0,
           "unit": "张",
-          "price": 9.9,
-          "ply": 0,
-          "cls": ""
+          "price": 8.9,
+          "ply": 4,
+          "cls": "4层"
         }
       ],
       "hist": [
@@ -200,13 +256,20 @@ window.SUPPLY_DATA = {
           "per100": 11.7857,
           "total": 84.0,
           "spec": "7张×12包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 8.9,
+          "per100": 10.5952,
+          "total": 84.0,
+          "spec": "7张×12包"
         }
       ],
-      "lastLow": 11.7857
+      "lastLow": 10.5952
     },
     {
       "cat": "洗脸巾",
-      "name": "洗脸巾",
+      "name": "得宝",
       "unit": "抽",
       "stock": 138.0,
       "stockAt": "2026-12-02",
@@ -215,7 +278,7 @@ window.SUPPLY_DATA = {
       "rateSlow": 90.0,
       "offers": [
         {
-          "name": "洗脸巾",
+          "name": "得宝",
           "spec": "70抽×5包",
           "total": 350.0,
           "unit": "抽",
@@ -224,29 +287,20 @@ window.SUPPLY_DATA = {
           "cls": ""
         },
         {
-          "name": "洗脸巾",
-          "spec": "160抽",
+          "name": "得宝",
+          "spec": "160抽×1包",
           "total": 160.0,
           "unit": "抽",
-          "price": 29.9,
+          "price": 27.9,
           "ply": 0,
           "cls": ""
         },
         {
-          "name": "洗脸巾",
-          "spec": "70抽×6包",
-          "total": 420.0,
-          "unit": "抽",
-          "price": 82.9,
-          "ply": 0,
-          "cls": ""
-        },
-        {
-          "name": "洗脸巾",
+          "name": "得宝",
           "spec": "70抽×1包",
           "total": 70.0,
           "unit": "抽",
-          "price": 14.9,
+          "price": 15.3,
           "ply": 0,
           "cls": ""
         }
@@ -279,6 +333,27 @@ window.SUPPLY_DATA = {
           "per100": 19.7381,
           "total": 420.0,
           "spec": "70抽×6包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 59.9,
+          "per100": 17.1143,
+          "total": 350.0,
+          "spec": "70抽×5包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 27.9,
+          "per100": 17.4375,
+          "total": 160.0,
+          "spec": "160抽×1包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 15.3,
+          "per100": 21.8571,
+          "total": 70.0,
+          "spec": "70抽×1包"
         }
       ],
       "lastLow": 17.1143
@@ -303,11 +378,11 @@ window.SUPPLY_DATA = {
           "cls": ""
         },
         {
-          "name": "湿巾",
-          "spec": "80抽",
+          "name": "洁柔 EDI纯水",
+          "spec": "80抽×1包",
           "total": 80.0,
           "unit": "抽",
-          "price": 8.9,
+          "price": 8.91,
           "ply": 0,
           "cls": ""
         }
@@ -326,13 +401,27 @@ window.SUPPLY_DATA = {
           "per100": 7.2708,
           "total": 480.0,
           "spec": "80抽×6包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 8.91,
+          "per100": 11.1375,
+          "total": 80.0,
+          "spec": "80抽×1包"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 34.9,
+          "per100": 7.2708,
+          "total": 480.0,
+          "spec": "80抽×6包"
         }
       ],
       "lastLow": 7.2708
     },
     {
       "cat": "洗手液",
-      "name": "洗手液",
+      "name": "威露士 环保补充",
       "unit": "ml",
       "stock": 396.0,
       "stockAt": "2026-12-02",
@@ -341,8 +430,8 @@ window.SUPPLY_DATA = {
       "rateSlow": 123.0,
       "offers": [
         {
-          "name": "洗手液",
-          "spec": "(袋装)225ml×2袋+200ml×2袋",
+          "name": "威露士 环保补充",
+          "spec": "225ml×2+200ml×2袋",
           "total": 850.0,
           "unit": "ml",
           "price": 45.5,
@@ -350,7 +439,16 @@ window.SUPPLY_DATA = {
           "cls": "袋装"
         },
         {
-          "name": "洗手液",
+          "name": "威露士 镇店之宝",
+          "spec": "225ml×2瓶",
+          "total": 450.0,
+          "unit": "ml",
+          "price": 24.8,
+          "ply": 0,
+          "cls": "瓶装"
+        },
+        {
+          "name": "威露士",
           "spec": "225ml×4瓶",
           "total": 900.0,
           "unit": "ml",
@@ -359,17 +457,8 @@ window.SUPPLY_DATA = {
           "cls": "瓶装"
         },
         {
-          "name": "洗手液",
-          "spec": "225ml×2瓶",
-          "total": 450.0,
-          "unit": "ml",
-          "price": 29.9,
-          "ply": 0,
-          "cls": "瓶装"
-        },
-        {
-          "name": "洗手液",
-          "spec": "(袋装)200ml×2袋",
+          "name": "威露士 环保补充",
+          "spec": "200ml×2袋",
           "total": 400.0,
           "unit": "ml",
           "price": 34.9,
@@ -405,13 +494,41 @@ window.SUPPLY_DATA = {
           "per100": 5.3529,
           "total": 850.0,
           "spec": "(袋装)225ml×2袋+200ml×2袋"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 24.8,
+          "per100": 5.5111,
+          "total": 450.0,
+          "spec": "225ml×2瓶"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 49.9,
+          "per100": 5.5444,
+          "total": 900.0,
+          "spec": "225ml×4瓶"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 45.5,
+          "per100": 5.3529,
+          "total": 850.0,
+          "spec": "225ml×2+200ml×2袋"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 34.9,
+          "per100": 8.725,
+          "total": 400.0,
+          "spec": "200ml×2袋"
         }
       ],
       "lastLow": 5.3529
     },
     {
       "cat": "牙膏",
-      "name": "牙膏",
+      "name": "好易康 9号 护龈大规格",
       "unit": "g",
       "stock": 84.0,
       "stockAt": "2026-12-02",
@@ -420,7 +537,16 @@ window.SUPPLY_DATA = {
       "rateSlow": 83.0,
       "offers": [
         {
-          "name": "牙膏",
+          "name": "好易康 9号 护龈大规格",
+          "spec": "180g×3",
+          "total": 540.0,
+          "unit": "g",
+          "price": 156.9,
+          "ply": 0,
+          "cls": ""
+        },
+        {
+          "name": "好易康 9号",
           "spec": "120g×3支",
           "total": 360.0,
           "unit": "g",
@@ -429,7 +555,7 @@ window.SUPPLY_DATA = {
           "cls": ""
         },
         {
-          "name": "牙膏",
+          "name": "好易康 9号",
           "spec": "120g",
           "total": 120.0,
           "unit": "g",
@@ -452,26 +578,47 @@ window.SUPPLY_DATA = {
           "per100": 35.2778,
           "total": 360.0,
           "spec": "120g×3支"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 156.9,
+          "per100": 29.0556,
+          "total": 540.0,
+          "spec": "180g×3"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 127.0,
+          "per100": 35.2778,
+          "total": 360.0,
+          "spec": "120g×3支"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 49.9,
+          "per100": 41.5833,
+          "total": 120.0,
+          "spec": "120g"
         }
       ],
-      "lastLow": 35.2778
+      "lastLow": 29.0556
     },
     {
       "cat": "洗衣液",
-      "name": "威露士 la 有氧洗衣液 松木香",
+      "name": "威露士 la 有氧 松木香",
       "unit": "ml",
-      "stock": 2100.0,
+      "stock": 1100.0,
       "stockAt": "2026-12-02",
       "rate": 500.0,
       "rateFast": 625.0,
       "rateSlow": 375.0,
       "offers": [
         {
-          "name": "威露士 la 有氧洗衣液 松木香",
-          "spec": "2L",
-          "total": 2000.0,
+          "name": "威露士 la 有氧 松木香",
+          "spec": "1L",
+          "total": 1000.0,
           "unit": "ml",
-          "price": 18.77,
+          "price": 18.9,
           "ply": 0,
           "cls": ""
         }
@@ -497,13 +644,20 @@ window.SUPPLY_DATA = {
           "per100": 0.9385,
           "total": 2000.0,
           "spec": "2L"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 18.9,
+          "per100": 1.89,
+          "total": 1000.0,
+          "spec": "1L"
         }
       ],
       "lastLow": 0.9385
     },
     {
       "cat": "衣物消毒液",
-      "name": "威露士 衣物消毒液 清新",
+      "name": "威露士 清新",
       "unit": "ml",
       "stock": 1600.0,
       "stockAt": "2026-12-02",
@@ -512,7 +666,7 @@ window.SUPPLY_DATA = {
       "rateSlow": 300.0,
       "offers": [
         {
-          "name": "威露士 衣物消毒液 清新",
+          "name": "威露士 清新",
           "spec": "1.6L",
           "total": 1600.0,
           "unit": "ml",
@@ -528,13 +682,20 @@ window.SUPPLY_DATA = {
           "per100": 1.98,
           "total": 1600.0,
           "spec": "1.6L"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 31.68,
+          "per100": 1.98,
+          "total": 1600.0,
+          "spec": "1.6L"
         }
       ],
       "lastLow": 1.98
     },
     {
       "cat": "沐浴露",
-      "name": "沐浴露",
+      "name": "威露士 松木精油",
       "unit": "ml",
       "stock": 30.0,
       "stockAt": "2026-12-02",
@@ -543,7 +704,7 @@ window.SUPPLY_DATA = {
       "rateSlow": 281.0,
       "offers": [
         {
-          "name": "沐浴露",
+          "name": "威露士 松木精油",
           "spec": "300ml",
           "total": 300.0,
           "unit": "ml",
@@ -559,13 +720,20 @@ window.SUPPLY_DATA = {
           "per100": 13.3,
           "total": 300.0,
           "spec": "300ml"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 39.9,
+          "per100": 13.3,
+          "total": 300.0,
+          "spec": "300ml"
         }
       ],
       "lastLow": 13.3
     },
     {
       "cat": "洗发水",
-      "name": "洗发水",
+      "name": "朴夏 绿柚香氛控油蓬松",
       "unit": "ml",
       "stock": 322.0,
       "stockAt": "2026-12-02",
@@ -574,7 +742,7 @@ window.SUPPLY_DATA = {
       "rateSlow": 270.0,
       "offers": [
         {
-          "name": "洗发水",
+          "name": "朴夏 绿柚香氛控油蓬松",
           "spec": "288ml",
           "total": 288.0,
           "unit": "ml",
@@ -597,13 +765,20 @@ window.SUPPLY_DATA = {
           "per100": 6.875,
           "total": 288.0,
           "spec": "288ml"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 19.8,
+          "per100": 6.875,
+          "total": 288.0,
+          "spec": "288ml"
         }
       ],
       "lastLow": 6.875
     },
     {
       "cat": "薄荷糖",
-      "name": "都市牧场 无糖薄荷糖 柠檬味",
+      "name": "都市牧场 无糖",
       "unit": "g",
       "stock": 91.0,
       "stockAt": "2026-12-02",
@@ -612,11 +787,20 @@ window.SUPPLY_DATA = {
       "rateSlow": 45.0,
       "offers": [
         {
-          "name": "都市牧场 无糖薄荷糖 柠檬味",
-          "spec": "45g",
+          "name": "都市牧场 无糖",
+          "spec": "45g 柠檬味",
           "total": 45.0,
           "unit": "g",
           "price": 6.21,
+          "ply": 0,
+          "cls": ""
+        },
+        {
+          "name": "都市牧场 无糖",
+          "spec": "45g 青橘味",
+          "total": 45.0,
+          "unit": "g",
+          "price": 7.9,
           "ply": 0,
           "cls": ""
         }
@@ -635,6 +819,20 @@ window.SUPPLY_DATA = {
           "per100": 13.8,
           "total": 45.0,
           "spec": "45g"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 6.21,
+          "per100": 13.8,
+          "total": 45.0,
+          "spec": "45g 柠檬味"
+        },
+        {
+          "d": "2026-12-02",
+          "raw": 7.9,
+          "per100": 17.5556,
+          "total": 45.0,
+          "spec": "45g 青橘味"
         }
       ],
       "lastLow": 13.8
